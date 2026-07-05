@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220" fill="none">
+  <defs>
+    <linearGradient id="hero" x1="52" y1="54" x2="154" y2="154" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5B6CFF"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="duneA" x1="18" y1="146" x2="126" y2="188" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDE68A"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="duneB" x1="88" y1="138" x2="206" y2="190" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDBA74"/>
+      <stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+
+  <g opacity="0.45">
+    <path d="M22 28C33 20 45 21 56 29" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"/>
+    <path d="M24 26C33 35 35 46 28 56" stroke="#94A3B8" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M32 32C38 38 39 46 34 53" stroke="#CBD5E1" stroke-width="1.9" stroke-linecap="round"/>
+    <path d="M198 28C187 20 175 21 164 29" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"/>
+    <path d="M196 26C187 35 185 46 192 56" stroke="#94A3B8" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M188 32C182 38 181 46 186 53" stroke="#CBD5E1" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+
+  <ellipse cx="110" cy="182" rx="50" ry="10" fill="#0F172A" opacity="0.12">
+    <animate attributeName="rx" values="48;54;48" dur="2s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <path d="M8 178C34 152 74 150 112 176H8Z" fill="url(#duneA)">
+    <animate attributeName="d" dur="4s" repeatCount="indefinite" values="M8 178C34 152 74 150 112 176H8Z;M8 178C38 146 76 154 112 176H8Z;M8 178C34 152 74 150 112 176H8Z"/>
+  </path>
+  <path d="M84 182C124 144 168 144 212 182H84Z" fill="url(#duneB)">
+    <animate attributeName="d" dur="4.6s" repeatCount="indefinite" values="M84 182C124 144 168 144 212 182H84Z;M84 182C128 150 172 140 212 182H84Z;M84 182C124 144 168 144 212 182H84Z"/>
+  </path>
+
+  <g transform="translate(54 44)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -5; 0 0" dur="1.7s" repeatCount="indefinite"/>
+      <rect x="0" y="34" width="112" height="96" rx="24" fill="url(#hero)"/>
+      <circle cx="36" cy="72" r="16" fill="#fff" opacity="0.95"/>
+      <circle cx="76" cy="72" r="16" fill="#fff" opacity="0.95"/>
+      <circle cx="32" cy="68" r="4" fill="#0F172A"/>
+      <circle cx="80" cy="68" r="4" fill="#0F172A"/>
+      <path d="M31 97C37 89 45 86 56 86C67 86 75 89 81 97" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <path d="M18 18L32 30L20 42" stroke="#FCD34D" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+      <animateTransform attributeName="transform" type="rotate" values="0 26 31; 10 26 31; 0 26 31" dur="1.4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M92 18L78 28L90 40" stroke="#F472B6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+      <animateTransform attributeName="transform" type="rotate" values="0 84 29; -10 84 29; 0 84 29" dur="1.4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <g opacity="0.9">
+    <circle cx="46" cy="64" r="6" fill="#F59E0B">
+      <animate attributeName="cy" values="64;56;64" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="174" cy="70" r="5" fill="#EC4899">
+      <animate attributeName="cy" values="70;78;70" dur="1.35s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="162" cy="150" r="7" fill="#10B981">
+      <animate attributeName="cy" values="150;142;150" dur="1.7s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

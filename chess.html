@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>WordPuzz - Chess</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-row">
+        <div class="brand-row">
+          <a class="page-back" href="index.html" aria-label="Back to home"><- WordPuzz</a>
+        </div>
+        <div class="toolbar-right">
+          <a class="token-balance" href="store.html" aria-label="Open token store">
+            <span class="token-balance-label">Tokens</span>
+            <strong class="token-balance-value">0</strong>
+          </a>
+          <button id="theme-toggle" aria-label="Toggle dark mode" class="icon-btn" type="button">
+            <svg id="theme-icon" width="28" height="28" viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+          </button>
+          <a href="profile.html" aria-label="Open profile">
+            <img src="assets/images/pfp.svg" alt="Account" class="pfp">
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="chess-hero container">
+      <section class="chess-intro">
+        <h2>Chess</h2>
+        <p>Find the best tactical move, play it on the board, and clear the puzzle.</p>
+      </section>
+
+      <section class="chess-layout" aria-label="Chess puzzle">
+        <article class="chess-card chess-board-card">
+          <div class="chess-board-head">
+            <p class="chess-status" id="chess-status" role="status" aria-live="polite">Ready. Select a white piece, then choose a destination square.</p>
+            <p class="chess-progress" id="chess-progress">0/6 solved</p>
+          </div>
+
+          <div class="chess-clue-shell">
+            <span class="chess-clue-label">Puzzle</span>
+            <strong id="chess-clue" class="chess-clue">Loading...</strong>
+          </div>
+
+          <div class="chess-board-wrap">
+            <div id="chess-board" class="chess-board" role="grid" aria-label="Chess board"></div>
+          </div>
+
+          <div class="chess-actions" aria-label="Chess actions">
+            <button id="chess-submit" class="chess-btn" type="button">Play Move</button>
+            <button id="chess-clear" class="chess-btn chess-btn-quiet" type="button">Clear</button>
+            <button id="chess-shuffle" class="chess-btn chess-btn-quiet" type="button">Next Puzzle</button>
+            <button id="chess-skip" class="chess-btn chess-btn-quiet" type="button">Skip</button>
+          </div>
+        </article>
+
+        <article class="chess-card chess-side-card">
+          <div class="chess-side-head">
+            <h3>Solved Puzzles</h3>
+            <p>The puzzle list grows as you solve positions.</p>
+          </div>
+
+          <ol id="chess-solved" class="chess-solved"></ol>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 WordPuzz. Built for word-game lovers.</p>
+      </div>
+    </footer>
+
+    <script src="js/theme.js"></script>
+    <script src="js/wallet.js"></script>
+    <script src="js/social.js"></script>
+    <script src="js/chess.js"></script>
+    <script type="module" src="js/firebase.js"></script>
+    <script type="module" src="js/firebase-auth.js"></script>
+  </body>
+</html>

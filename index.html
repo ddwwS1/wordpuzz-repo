@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>WordPuzz — Play Word Puzzle Games</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <div id="splash-screen" class="splash-screen" aria-hidden="true">
+      <div class="splash-logo-wrap">
+        <svg class="splash-logo-icon" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="8" y="8" width="64" height="64" rx="22" fill="url(#splash-bg)"/>
+          <path d="M26 30C26 25.5817 29.5817 22 34 22H39V27.5C39 30.5376 41.4624 33 44.5 33C47.5376 33 50 30.5376 50 27.5V22H54C58.4183 22 62 25.5817 62 30V34H56.5C53.4624 34 51 36.4624 51 39.5C51 42.5376 53.4624 45 56.5 45H62V50C62 54.4183 58.4183 58 54 58H49V52.5C49 49.4624 46.5376 47 43.5 47C40.4624 47 38 49.4624 38 52.5V58H34C29.5817 58 26 54.4183 26 50V46H31.5C34.5376 46 37 43.5376 37 40.5C37 37.4624 34.5376 35 31.5 35H26V30Z" fill="#F8FBFF"/>
+          <defs>
+            <linearGradient id="splash-bg" x1="8" y1="8" x2="72" y2="72" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#5B6CFF"/>
+              <stop offset="1" stop-color="#10B981"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <h1 class="splash-logo-word">WordPuzz</h1>
+        <p class="splash-logo-copy">Unravel. Solve. Win.</p>
+      </div>
+    </div>
+    <header class="site-header">
+      <div class="container header-row">
+        <div class="brand-row">
+          <h1 class="logo">WordPuzz</h1>
+        </div>
+
+
+
+        <div class="toolbar-right">
+          <a class="token-balance" href="store.html" aria-label="Open token store">
+            <span class="token-balance-label">Tokens</span>
+            <strong class="token-balance-value">0</strong>
+          </a>
+          <a class="premium-badge" href="subscription-plans.html" aria-label="Go premium">
+            <span class="premium-badge-label">Go premium</span>
+          </a>
+          <button id="theme-toggle" aria-label="Toggle dark mode" class="icon-btn" type="button">
+            <svg id="theme-icon" width="28" height="28" viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+          </button>
+          <a href="profile.html" aria-label="Open profile">
+            <img src="assets/images/pfp.svg" alt="Account" class="pfp">
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="hero container">
+      <section class="intro">
+        <h2>Sharpen your mind with fun word puzzles</h2>
+        <p>Play multiple games — crosswords, bingo, anagrams, word searches and more.</p>
+      </section>
+
+      <section id="games" class="games-grid">
+        <a class="game-card game-card-crossword" href="crossword.html">
+          <span class="game-card-icon-shell" aria-hidden="true">
+            <svg class="game-card-icon game-card-icon-crossword" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="10" y="10" width="76" height="76" rx="18" fill="#F8FAFF" stroke="#D6DEFF" stroke-width="2"/>
+              <path d="M29 20V76" stroke="#C7D2FE" stroke-width="3" stroke-linecap="round"/>
+              <path d="M48 20V76" stroke="#C7D2FE" stroke-width="3" stroke-linecap="round"/>
+              <path d="M67 20V76" stroke="#C7D2FE" stroke-width="3" stroke-linecap="round"/>
+              <path d="M20 29H76" stroke="#C7D2FE" stroke-width="3" stroke-linecap="round"/>
+              <path d="M20 48H76" stroke="#C7D2FE" stroke-width="3" stroke-linecap="round"/>
+              <path d="M20 67H76" stroke="#C7D2FE" stroke-width="3" stroke-linecap="round"/>
+              <g class="cw-squares">
+                <rect class="cw-square cw-square-1" x="20" y="20" width="19" height="19" rx="6" fill="#5B6CFF"/>
+                <rect class="cw-square cw-square-2" x="57" y="39" width="19" height="19" rx="6" fill="#5B6CFF"/>
+                <rect class="cw-square cw-square-3" x="39" y="57" width="19" height="19" rx="6" fill="#5B6CFF"/>
+              </g>
+              <path class="cw-clue" d="M56 21H72" stroke="#94A3FF" stroke-width="4" stroke-linecap="round"/>
+              <g class="cw-pencil">
+                <path d="M61 67L73.5 54.5L79.5 60.5L67 73L59 75L61 67Z" fill="#F59E0B"/>
+                <path d="M72.8 55.2L75.8 52.2C77.1 50.9 79.2 50.9 80.5 52.2L81.8 53.5C83.1 54.8 83.1 56.9 81.8 58.2L78.8 61.2" stroke="#FB923C" stroke-width="3" stroke-linecap="round"/>
+                <path d="M59 75L62.5 71.5L66.5 75.5L59 75Z" fill="#7C2D12"/>
+              </g>
+            </svg>
+          </span>
+          <h3>Crossword</h3>
+          <p>Classic clues and grids to solve.</p>
+        </a>
+
+        <a class="game-card game-card-word-search" href="word-search.html">
+          <span class="game-card-icon-shell" aria-hidden="true">
+            <svg class="game-card-icon game-card-icon-word-search" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="10" y="10" width="52" height="52" rx="14" fill="#F5FFFB" stroke="#C6F3DF" stroke-width="2"/>
+              <g fill="#10B981" font-size="9" font-weight="700" font-family="Segoe UI, Arial, sans-serif">
+                <text x="18" y="27">W</text>
+                <text x="31" y="27">O</text>
+                <text x="44" y="27">R</text>
+                <text x="18" y="40">G</text>
+                <text x="31" y="40">D</text>
+                <text x="44" y="40">E</text>
+                <text x="18" y="53">P</text>
+                <text x="31" y="53">U</text>
+                <text x="44" y="53">Z</text>
+              </g>
+              <path class="ws-highlight" d="M18 52L46 24" stroke="#34D399" stroke-width="7" stroke-linecap="round"/>
+              <g class="ws-magnifier">
+                <circle cx="63" cy="63" r="15" fill="#fff" stroke="#059669" stroke-width="5"/>
+                <path d="M73.5 73.5L83 83" stroke="#059669" stroke-width="5" stroke-linecap="round"/>
+                <path class="ws-scan" d="M57 63H69" stroke="#34D399" stroke-width="4" stroke-linecap="round"/>
+              </g>
+            </svg>
+          </span>
+          <h3>Word Search</h3>
+          <p>Find hidden words in the grid.</p>
+        </a>
+
+        <a class="game-card game-card-bingo" href="bingo.html">
+          <span class="game-card-icon-shell" aria-hidden="true">
+            <svg class="game-card-icon game-card-icon-bingo" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="11" y="12" width="58" height="58" rx="16" fill="#FFF8EC" stroke="#F5D08A" stroke-width="2"/>
+              <g stroke="#FDBA74" stroke-width="3" stroke-linecap="round">
+                <path d="M23 26H57"/>
+                <path d="M23 38H57"/>
+                <path d="M23 50H57"/>
+                <path d="M31 18V62"/>
+                <path d="M43 18V62"/>
+                <path d="M55 18V62"/>
+              </g>
+              <g class="bg-chip bg-chip-1">
+                <circle cx="25" cy="25" r="7" fill="#F59E0B"/>
+                <text x="25" y="28" fill="#fff" font-size="8" font-weight="800" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">B</text>
+              </g>
+              <g class="bg-chip bg-chip-2">
+                <circle cx="37" cy="37" r="7" fill="#FB7185"/>
+                <text x="37" y="40" fill="#fff" font-size="8" font-weight="800" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">I</text>
+              </g>
+              <g class="bg-chip bg-chip-3">
+                <circle cx="49" cy="49" r="7" fill="#10B981"/>
+                <text x="49" y="52" fill="#fff" font-size="8" font-weight="800" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">N</text>
+              </g>
+              <g class="bg-dauber">
+                <circle cx="73" cy="27" r="13" fill="#5B6CFF"/>
+                <path d="M66 27H80" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+                <path d="M73 20V34" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+                <path d="M61 46L73 58" stroke="#94A3FF" stroke-width="6" stroke-linecap="round"/>
+              </g>
+            </svg>
+          </span>
+          <h3>Bingo</h3>
+          <p>Call numbers and complete a winning line.</p>
+        </a>
+
+        <a class="game-card game-card-anagram" href="anagram.html">
+          <span class="game-card-icon-shell" aria-hidden="true">
+            <svg class="game-card-icon game-card-icon-anagram" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path class="ag-arrow-ring" d="M26 31C32 23 40 19 48 19C57 19 65 23 70 30" stroke="#F59E0B" stroke-width="5" stroke-linecap="round"/>
+              <path d="M67 23H74V30" stroke="#F59E0B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path class="ag-arrow-ring" d="M70 65C64 73 56 77 48 77C39 77 31 73 26 66" stroke="#F59E0B" stroke-width="5" stroke-linecap="round"/>
+              <path d="M29 73H22V66" stroke="#F59E0B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+              <g class="ag-tile ag-tile-a">
+                <rect x="16" y="35" width="22" height="22" rx="7" fill="#FBBF24"/>
+                <text x="27" y="50" fill="#fff" font-size="12" font-weight="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">A</text>
+              </g>
+              <g class="ag-tile ag-tile-n">
+                <rect x="37" y="24" width="22" height="22" rx="7" fill="#F59E0B"/>
+                <text x="48" y="39" fill="#fff" font-size="12" font-weight="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">N</text>
+              </g>
+              <g class="ag-tile ag-tile-g">
+                <rect x="58" y="35" width="22" height="22" rx="7" fill="#FB923C"/>
+                <text x="69" y="50" fill="#fff" font-size="12" font-weight="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">G</text>
+              </g>
+            </svg>
+          </span>
+          <h3>Anagram</h3>
+          <p>Unscramble letters to find words.</p>
+        </a>
+
+        <a class="game-card game-card-scramble" href="scramble.html">
+          <span class="game-card-icon-shell" aria-hidden="true">
+            <svg class="game-card-icon game-card-icon-scramble" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path class="sc-arrow sc-arrow-1" d="M28 31C35 24 44 22 53 24" stroke="#E11D48" stroke-width="5" stroke-linecap="round"/>
+              <path d="M49 18L56 24L49 30" stroke="#E11D48" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path class="sc-arrow sc-arrow-2" d="M68 65C61 72 52 74 43 72" stroke="#E11D48" stroke-width="5" stroke-linecap="round"/>
+              <path d="M47 78L40 72L47 66" stroke="#E11D48" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+              <g class="sc-tile sc-tile-1">
+                <rect x="16" y="34" width="22" height="22" rx="7" fill="#FB7185"/>
+                <text x="27" y="49" fill="#fff" font-size="12" font-weight="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">W</text>
+              </g>
+              <g class="sc-tile sc-tile-2">
+                <rect x="58" y="24" width="22" height="22" rx="7" fill="#EF4444"/>
+                <text x="69" y="39" fill="#fff" font-size="12" font-weight="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">O</text>
+              </g>
+              <g class="sc-tile sc-tile-3">
+                <rect x="27" y="58" width="22" height="22" rx="7" fill="#F43F5E"/>
+                <text x="38" y="73" fill="#fff" font-size="12" font-weight="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">R</text>
+              </g>
+              <g class="sc-tile sc-tile-4">
+                <rect x="60" y="58" width="22" height="22" rx="7" fill="#FDA4AF"/>
+                <text x="71" y="73" fill="#fff" font-size="12" font-weight="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">D</text>
+              </g>
+            </svg>
+          </span>
+          <h3>Scramble</h3>
+          <p>Reorder letters to make words fast.</p>
+        </a>
+
+        <a class="game-card game-card-wordle" href="wordle.html">
+          <span class="game-card-icon-shell" aria-hidden="true">
+            <svg class="game-card-icon game-card-icon-wordle" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="13" y="14" width="70" height="68" rx="18" fill="#F8FAFF" stroke="#D6DEFF" stroke-width="2"/>
+              <g class="wl-row wl-row-1">
+                <rect x="21" y="22" width="11" height="11" rx="3" fill="#10B981"/>
+                <rect x="36" y="22" width="11" height="11" rx="3" fill="#F59E0B"/>
+                <rect x="51" y="22" width="11" height="11" rx="3" fill="#5B6CFF"/>
+                <rect x="66" y="22" width="11" height="11" rx="3" fill="#94A3B8"/>
+              </g>
+              <g class="wl-row wl-row-2">
+                <rect x="21" y="37" width="11" height="11" rx="3" fill="#94A3B8"/>
+                <rect x="36" y="37" width="11" height="11" rx="3" fill="#FB7185"/>
+                <rect x="51" y="37" width="11" height="11" rx="3" fill="#10B981"/>
+                <rect x="66" y="37" width="11" height="11" rx="3" fill="#94A3B8"/>
+              </g>
+              <g class="wl-row wl-row-3">
+                <rect x="21" y="52" width="11" height="11" rx="3" fill="#94A3B8"/>
+                <rect x="36" y="52" width="11" height="11" rx="3" fill="#94A3B8"/>
+                <rect x="51" y="52" width="11" height="11" rx="3" fill="#F59E0B"/>
+                <rect x="66" y="52" width="11" height="11" rx="3" fill="#5B6CFF"/>
+              </g>
+              <path class="wl-check" d="M26 63L30 67L37 58" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <h3>Wordle</h3>
+          <p>Guess the hidden word in six tries.</p>
+        </a>
+
+        <a class="game-card game-card-chess" href="chess.html">
+          <span class="game-card-icon-shell" aria-hidden="true">
+            <svg class="game-card-icon game-card-icon-chess" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="12" y="12" width="72" height="72" rx="18" fill="#F8FAFF" stroke="#D6DEFF" stroke-width="2"/>
+              <g class="ch-board">
+                <rect x="21" y="21" width="18" height="18" rx="4" fill="#E2E8F0"/>
+                <rect x="39" y="21" width="18" height="18" rx="4" fill="#FFFFFF"/>
+                <rect x="57" y="21" width="18" height="18" rx="4" fill="#E2E8F0"/>
+                <rect x="21" y="39" width="18" height="18" rx="4" fill="#FFFFFF"/>
+                <rect x="39" y="39" width="18" height="18" rx="4" fill="#E2E8F0"/>
+                <rect x="57" y="39" width="18" height="18" rx="4" fill="#FFFFFF"/>
+                <rect x="21" y="57" width="18" height="18" rx="4" fill="#E2E8F0"/>
+                <rect x="39" y="57" width="18" height="18" rx="4" fill="#FFFFFF"/>
+                <rect x="57" y="57" width="18" height="18" rx="4" fill="#E2E8F0"/>
+              </g>
+              <g class="ch-piece ch-queen">
+                <path d="M31 27L28 21L34 24L38 20L37 27L31 27Z" fill="#F59E0B"/>
+                <rect x="30" y="27" width="8" height="13" rx="4" fill="#F59E0B"/>
+              </g>
+              <g class="ch-piece ch-king">
+                <rect x="58" y="52" width="8" height="13" rx="4" fill="#5B6CFF"/>
+                <path d="M62 48V56M58 52H66" stroke="#5B6CFF" stroke-width="2" stroke-linecap="round"/>
+              </g>
+            </svg>
+          </span>
+          <h3>Chess</h3>
+          <p>Solve quick tactical puzzles.</p>
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 WordPuzz. Built for word-game lovers.</p>
+                <nav class="nav">
+          <a href="#games">Games</a>
+          <a href="#about">About</a>
+        </nav>
+      </div>
+    </footer>
+    <script src="js/theme.js"></script>
+    <script src="js/wallet.js"></script>
+    <script src="js/splash.js"></script>
+    <script src="js/social.js"></script>
+    <script type="module" src="js/firebase.js"></script>
+    <script type="module" src="js/firebase-auth.js"></script>
+  </body>
+</html>

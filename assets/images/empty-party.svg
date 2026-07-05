@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <linearGradient id="partyGrad" x1="38" y1="38" x2="160" y2="158" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#EF4444"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="100" cy="168" rx="38" ry="9" fill="#0F172A" opacity="0.12">
+    <animate attributeName="rx" values="36;42;36" dur="1.8s" repeatCount="indefinite"/>
+  </ellipse>
+  <g transform="translate(44 34)">
+    <rect x="0" y="28" width="112" height="96" rx="26" fill="url(#partyGrad)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="1.5s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="38" cy="72" r="14" fill="#fff"/>
+    <circle cx="74" cy="72" r="14" fill="#fff"/>
+    <circle cx="34" cy="68" r="4" fill="#111827"/>
+    <circle cx="78" cy="68" r="4" fill="#111827"/>
+    <path d="M32 100C39 92 47 88 56 88C65 88 73 92 80 100" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+    <path d="M18 18L28 30L18 42" stroke="#FDE68A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <animateTransform attributeName="transform" type="rotate" values="0 23 30;10 23 30;0 23 30" dur="1.2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M94 18L84 30L94 42" stroke="#FDBA74" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <animateTransform attributeName="transform" type="rotate" values="0 89 30;-10 89 30;0 89 30" dur="1.2s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <circle cx="36" cy="58" r="5" fill="#F472B6">
+    <animate attributeName="cy" values="58;50;58" dur="1.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="164" cy="64" r="6" fill="#60A5FA">
+    <animate attributeName="cy" values="64;72;64" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="154" cy="142" r="5" fill="#34D399">
+    <animate attributeName="cy" values="142;136;142" dur="1.7s" repeatCount="indefinite"/>
+  </circle>
+</svg>

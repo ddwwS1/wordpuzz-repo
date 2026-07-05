@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>WordPuzz - Sign In</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-row">
+        <div class="brand-row">
+          <a class="page-back" href="index.html" aria-label="Back to home"><- WordPuzz</a>
+        </div>
+        <div class="toolbar-right">
+          <a class="token-balance" href="store.html" aria-label="Open token store">
+            <span class="token-balance-label">Tokens</span>
+            <strong class="token-balance-value">0</strong>
+          </a>
+          <button id="theme-toggle" aria-label="Toggle dark mode" class="icon-btn" type="button">
+            <svg id="theme-icon" width="28" height="28" viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+          </button>
+          <a href="profile.html" aria-label="Open profile">
+            <img src="assets/images/pfp.svg" alt="Account" class="pfp">
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="auth-hero container">
+      <section class="auth-intro">
+        <h2>Sign In</h2>
+        <p>Use your Firebase account to sync progress, profile updates, and purchases across the site.</p>
+      </section>
+
+      <section class="auth-layout" aria-label="Authentication">
+        <article class="auth-card">
+          <h3 class="store-section-title">Log In</h3>
+          <form id="login-form" class="auth-form">
+            <label class="auth-label" for="login-email">Email</label>
+            <input id="login-email" class="auth-input" type="email" autocomplete="email" placeholder="you@example.com" required>
+
+            <label class="auth-label" for="login-password">Password</label>
+            <input id="login-password" class="auth-input" type="password" autocomplete="current-password" placeholder="Your password" required>
+
+            <div class="auth-actions">
+              <button class="auth-btn" type="submit">Log in</button>
+              <button id="google-login" class="auth-btn auth-btn-quiet" type="button">Continue with Google</button>
+            </div>
+          </form>
+        </article>
+
+        <article class="auth-card">
+          <h3 class="store-section-title">Create Account</h3>
+          <form id="signup-form" class="auth-form">
+            <label class="auth-label" for="signup-name">Display name</label>
+            <input id="signup-name" class="auth-input" type="text" autocomplete="nickname" placeholder="Your display name" maxlength="28" required>
+
+            <label class="auth-label" for="signup-email">Email</label>
+            <input id="signup-email" class="auth-input" type="email" autocomplete="email" placeholder="you@example.com" required>
+
+            <label class="auth-label" for="signup-password">Password</label>
+            <input id="signup-password" class="auth-input" type="password" autocomplete="new-password" placeholder="Create a password" required>
+
+            <div class="auth-actions">
+              <button class="auth-btn" type="submit">Create account</button>
+              <button id="anon-login" class="auth-btn auth-btn-quiet" type="button">Continue anonymously</button>
+            </div>
+          </form>
+        </article>
+
+        <article class="auth-card auth-panel-card">
+          <h3 class="store-section-title">Status</h3>
+          <p id="auth-current-user" class="auth-current-user">No user signed in yet.</p>
+          <p id="auth-status" class="store-status" role="status" aria-live="polite"></p>
+          <div class="auth-actions">
+            <a class="auth-btn auth-btn-quiet" href="profile.html">Open profile</a>
+            <button id="auth-reset-password" class="auth-btn auth-btn-quiet" type="button">Reset password</button>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 WordPuzz. Built for word-game lovers.</p>
+      </div>
+    </footer>
+
+    <script src="js/theme.js"></script>
+    <script src="js/wallet.js"></script>
+    <script type="module" src="js/firebase.js"></script>
+    <script type="module" src="js/firebase-auth.js"></script>
+    <script type="module" src="js/auth.js"></script>
+  </body>
+</html>

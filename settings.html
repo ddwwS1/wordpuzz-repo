@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>WordPuzz - Settings</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-row">
+        <div class="brand-row">
+          <a class="page-back" href="profile.html" aria-label="Back to profile"><- Profile</a>
+        </div>
+        <div class="toolbar-right">
+          <a class="token-balance" href="store.html" aria-label="Open token store">
+            <span class="token-balance-label">Tokens</span>
+            <strong class="token-balance-value">0</strong>
+          </a>
+          <button id="theme-toggle" aria-label="Toggle dark mode" class="icon-btn" type="button">
+            <svg id="theme-icon" width="28" height="28" viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+          </button>
+          <a href="profile.html" aria-label="Open profile">
+            <img src="assets/images/pfp.svg" alt="Account" class="pfp">
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="profile-hero container">
+      <section class="profile-intro">
+        <h2>Settings</h2>
+        <p>Customize your experience and account preferences.</p>
+      </section>
+
+      <section class="profile-grid" aria-label="Settings">
+        <article class="profile-card">
+          <h3 class="store-section-title">Gameplay Preferences</h3>
+          <form id="settings-form" class="settings-form">
+            <label class="settings-row">
+              <input id="setting-sound" type="checkbox">
+              <span>Enable sound effects</span>
+            </label>
+            <label class="settings-row">
+              <input id="setting-notifications" type="checkbox">
+              <span>Enable notifications</span>
+            </label>
+            <label class="settings-row">
+              <input id="setting-compact-chat" type="checkbox">
+              <span>Use compact chat layout</span>
+            </label>
+            <button class="store-cta" type="submit">Save settings</button>
+          </form>
+          <p id="settings-status" class="store-status" role="status" aria-live="polite"></p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 WordPuzz. Built for word-game lovers.</p>
+      </div>
+    </footer>
+
+    <script src="js/theme.js"></script>
+    <script src="js/wallet.js"></script>
+    <script src="js/settings.js"></script>
+    <script type="module" src="js/firebase.js"></script>
+    <script type="module" src="js/firebase-auth.js"></script>
+  </body>
+</html>

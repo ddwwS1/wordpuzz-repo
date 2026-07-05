@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="34" y1="28" x2="182" y2="188" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5B6CFF"/>
+      <stop offset="1" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <rect x="24" y="28" width="172" height="156" rx="28" fill="#0F172A" opacity="0.08"/>
+  <g>
+    <ellipse cx="110" cy="187" rx="48" ry="10" fill="#0F172A" opacity="0.12">
+      <animate attributeName="rx" values="46;52;46" dur="1.9s" repeatCount="indefinite"/>
+    </ellipse>
+  </g>
+  <g transform="translate(54 42)">
+    <rect x="0" y="36" width="112" height="96" rx="24" fill="url(#bg)">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -5; 0 0" dur="1.7s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="36" cy="72" r="16" fill="#fff" opacity="0.95"/>
+    <circle cx="76" cy="72" r="16" fill="#fff" opacity="0.95"/>
+    <circle cx="32" cy="68" r="4" fill="#0F172A"/>
+    <circle cx="80" cy="68" r="4" fill="#0F172A"/>
+    <path d="M29 97C35.5 90.5 44.5 88 56 88C67.5 88 76.5 90.5 83 97" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+    <g>
+      <path d="M18 20L32 30L20 42" stroke="#FCD34D" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+        <animateTransform attributeName="transform" type="rotate" values="0 26 31; 12 26 31; 0 26 31" dur="1.4s" repeatCount="indefinite"/>
+      </path>
+      <path d="M92 18L78 28L90 40" stroke="#F472B6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+        <animateTransform attributeName="transform" type="rotate" values="0 84 29; -12 84 29; 0 84 29" dur="1.4s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </g>
+  <g opacity="0.9">
+    <circle cx="50" cy="54" r="6" fill="#F59E0B">
+      <animate attributeName="cy" values="54;46;54" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="176" cy="62" r="5" fill="#EC4899">
+      <animate attributeName="cy" values="62;70;62" dur="1.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="165" cy="156" r="7" fill="#10B981">
+      <animate attributeName="cy" values="156;148;156" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

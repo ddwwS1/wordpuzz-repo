@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>WordPuzz - Wordle</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-row">
+        <div class="brand-row">
+          <a class="page-back" href="index.html" aria-label="Back to home"><- WordPuzz</a>
+        </div>
+        <div class="toolbar-right">
+          <a class="token-balance" href="store.html" aria-label="Open token store">
+            <span class="token-balance-label">Tokens</span>
+            <strong class="token-balance-value">0</strong>
+          </a>
+          <button id="theme-toggle" aria-label="Toggle dark mode" class="icon-btn" type="button">
+            <svg id="theme-icon" width="28" height="28" viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+          </button>
+          <a href="profile.html" aria-label="Open profile">
+            <img src="assets/images/pfp.svg" alt="Account" class="pfp">
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="wordle-hero container">
+      <section class="wordle-intro">
+        <h2>Wordle</h2>
+        <p>Guess the hidden five-letter word in six tries. Green means right letter, right spot.</p>
+      </section>
+
+      <section class="wordle-layout" aria-label="Wordle game">
+        <article class="wordle-card wordle-board-card">
+          <div class="wordle-board-head">
+            <p class="wordle-status" id="wordle-status" role="status" aria-live="polite">Ready. Type a five-letter guess.</p>
+            <p class="wordle-progress" id="wordle-progress">0/6 solved</p>
+          </div>
+
+          <div class="wordle-clue-shell">
+            <span class="wordle-clue-label">Hint</span>
+            <strong id="wordle-clue" class="wordle-clue">Loading...</strong>
+          </div>
+
+          <div id="wordle-board" class="wordle-board" aria-label="Guess board"></div>
+
+          <div class="wordle-actions" aria-label="Wordle actions">
+            <button id="wordle-submit" class="wordle-btn" type="button">Enter</button>
+            <button id="wordle-clear" class="wordle-btn wordle-btn-quiet" type="button">Clear</button>
+            <button id="wordle-shuffle" class="wordle-btn wordle-btn-quiet" type="button">Shuffle</button>
+            <button id="wordle-skip" class="wordle-btn wordle-btn-quiet" type="button">Skip</button>
+          </div>
+
+          <div id="wordle-keyboard" class="wordle-keyboard" aria-label="Keyboard"></div>
+        </article>
+
+        <article class="wordle-card wordle-side-card">
+          <div class="wordle-side-head">
+            <h3>Solved Words</h3>
+            <p>Every correct answer is added to the list below.</p>
+          </div>
+
+          <ol id="wordle-solved" class="wordle-solved"></ol>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 WordPuzz. Built for word-game lovers.</p>
+      </div>
+    </footer>
+
+    <script src="js/theme.js"></script>
+    <script src="js/wallet.js"></script>
+    <script src="js/social.js"></script>
+    <script src="js/wordle.js"></script>
+    <script type="module" src="js/firebase.js"></script>
+    <script type="module" src="js/firebase-auth.js"></script>
+  </body>
+</html>

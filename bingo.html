@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>WordPuzz - Bingo</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-row">
+        <div class="brand-row">
+          <a class="page-back" href="index.html" aria-label="Back to home"><- WordPuzz</a>
+        </div>
+        <div class="toolbar-right">
+          <a class="token-balance" href="store.html" aria-label="Open token store">
+            <span class="token-balance-label">Tokens</span>
+            <strong class="token-balance-value">0</strong>
+          </a>
+          <button id="theme-toggle" aria-label="Toggle dark mode" class="icon-btn" type="button">
+            <svg id="theme-icon" width="28" height="28" viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+          </button>
+          <a href="profile.html" aria-label="Open profile">
+            <img src="assets/images/pfp.svg" alt="Account" class="pfp">
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="bingo-hero container">
+      <section class="bingo-intro">
+        <h2>Bingo</h2>
+        <p>Call numbers, mark matches, and complete a row, column, or diagonal before the card runs out.</p>
+      </section>
+
+      <section class="bingo-layout" aria-label="Bingo game">
+        <article class="bingo-card bingo-board-card">
+          <div class="bingo-board-head">
+            <p class="bingo-status" id="bingo-status" role="status" aria-live="polite">Ready. Call a number to begin.</p>
+            <p class="bingo-timer" id="bingo-timer" aria-live="off">00:00</p>
+          </div>
+
+          <div class="bingo-current-call-wrap">
+            <div class="bingo-current-call" aria-live="polite">
+              <span>Current call</span>
+              <strong id="bingo-current-call">—</strong>
+            </div>
+            <p class="bingo-called-count" id="bingo-called-count">0/75 called</p>
+          </div>
+
+          <div class="bingo-grid-wrap">
+            <div id="bingo-grid" class="bingo-grid" role="grid" aria-label="Bingo card"></div>
+          </div>
+
+          <div class="bingo-actions" aria-label="Bingo actions">
+            <button id="bingo-call" class="bingo-btn" type="button">Call Number</button>
+            <button id="bingo-reset" class="bingo-btn bingo-btn-quiet" type="button">New Card</button>
+          </div>
+        </article>
+
+        <article class="bingo-card bingo-history-card">
+          <div class="bingo-history-head">
+            <h3>Called Numbers</h3>
+            <p class="bingo-history-copy">Recent calls appear here as you play.</p>
+          </div>
+
+          <ol id="bingo-history" class="bingo-history"></ol>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 WordPuzz. Built for word-game lovers.</p>
+      </div>
+    </footer>
+
+    <script src="js/theme.js"></script>
+    <script src="js/wallet.js"></script>
+    <script src="js/social.js"></script>
+    <script src="js/bingo.js"></script>
+    <script type="module" src="js/firebase.js"></script>
+    <script type="module" src="js/firebase-auth.js"></script>
+  </body>
+</html>

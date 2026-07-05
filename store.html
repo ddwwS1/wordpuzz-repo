@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>WordPuzz — Store</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-row">
+        <div class="brand-row">
+          <a class="page-back" href="index.html" aria-label="Back to home">← WordPuzz</a>
+        </div>
+        <div class="toolbar-right">
+          <a class="token-balance" href="store.html" aria-label="Open token store">
+            <span class="token-balance-label">Tokens</span>
+            <strong class="token-balance-value">0</strong>
+          </a>
+          <button id="theme-toggle" aria-label="Toggle dark mode" class="icon-btn" type="button">
+            <svg id="theme-icon" width="28" height="28" viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+          </button>
+          <a href="profile.html" aria-label="Open profile">
+            <img src="assets/images/pfp.svg" alt="Account" class="pfp">
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="store-hero container">
+      <section class="store-intro">
+        <h2>WordPuzz Store</h2>
+        <p>Buy token packs with real money, then spend those tokens on cosmetic upgrades in-game.</p>
+      </section>
+
+      <section class="store-tabs" aria-label="Store tabs">
+        <button class="store-tab is-active" type="button" data-tab-target="tokens">Tokens</button>
+        <button class="store-tab" type="button" data-tab-target="cosmetics">Cosmetics</button>
+        <button class="store-tab" type="button" data-tab-target="inventory">Inventory</button>
+      </section>
+
+      <p id="store-status" class="store-status" role="status" aria-live="polite"></p>
+
+      <section class="store-section store-panel is-active" data-tab-panel="tokens" aria-label="Buy token packs">
+        <h3 class="store-section-title">Buy Tokens</h3>
+        <div class="store-grid">
+          <article class="store-card">
+            <span class="store-token-chip">250 Tokens</span>
+            <h4 class="store-card-title">Starter Pack</h4>
+            <p class="store-card-copy">Great for trying your first cosmetic unlocks.</p>
+            <p class="store-price">$2.99 <small>real money</small></p>
+            <button class="store-cta" type="button" data-buy-pack="starter" data-pack-tokens="250">Buy now</button>
+          </article>
+
+          <article class="store-card">
+            <span class="store-token-chip">900 Tokens</span>
+            <h4 class="store-card-title">Value Pack</h4>
+            <p class="store-card-copy">Most popular balance between price and rewards.</p>
+            <p class="store-price">$8.99 <small>real money</small></p>
+            <button class="store-cta" type="button" data-buy-pack="value" data-pack-tokens="900">Buy now</button>
+          </article>
+
+          <article class="store-card">
+            <span class="store-token-chip">2100 Tokens</span>
+            <h4 class="store-card-title">Collector Pack</h4>
+            <p class="store-card-copy">Best value for frequent players and cosmetic collectors.</p>
+            <p class="store-price">$17.99 <small>real money</small></p>
+            <button class="store-cta" type="button" data-buy-pack="collector" data-pack-tokens="2100">Buy now</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="store-section store-panel" data-tab-panel="cosmetics" aria-label="Buy cosmetics" hidden>
+        <h3 class="store-section-title">Cosmetics (Use Tokens)</h3>
+        <div class="store-subtabs" role="tablist" aria-label="Cosmetic categories">
+          <button class="store-subtab is-active" type="button" data-cosmetic-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="store-subtab" type="button" data-cosmetic-filter="bubbles" role="tab" aria-selected="false">Bubbles</button>
+          <button class="store-subtab" type="button" data-cosmetic-filter="profile" role="tab" aria-selected="false">Profile</button>
+          <button class="store-subtab" type="button" data-cosmetic-filter="interface" role="tab" aria-selected="false">Interface</button>
+          <button class="store-subtab" type="button" data-cosmetic-filter="effects" role="tab" aria-selected="false">Effects</button>
+        </div>
+        <div class="store-grid">
+          <article class="store-card cosmetic-card" data-cosmetic-id="neon-frame" data-cosmetic-cost="180" data-cosmetic-kind="profile">
+            <div class="cosmetic-swatch swatch-neon" aria-hidden="true"></div>
+            <h4 class="store-card-title">Neon Profile Frame</h4>
+            <p class="store-card-copy">Animated profile frame with vibrant neon glow.</p>
+            <span class="store-token-chip">180 Tokens</span>
+            <button class="store-cta" type="button" data-buy-cosmetic="neon-frame">Buy cosmetic</button>
+          </article>
+
+          <article class="store-card cosmetic-card" data-cosmetic-id="ember-theme" data-cosmetic-cost="240" data-cosmetic-kind="interface">
+            <div class="cosmetic-swatch swatch-ember" aria-hidden="true"></div>
+            <h4 class="store-card-title">Ember Chat Theme</h4>
+            <p class="store-card-copy">Warm red/orange bubble style for your chat window.</p>
+            <span class="store-token-chip">240 Tokens</span>
+            <button class="store-cta" type="button" data-buy-cosmetic="ember-theme">Buy cosmetic</button>
+          </article>
+
+          <article class="store-card cosmetic-card" data-cosmetic-id="forest-nameplate" data-cosmetic-cost="320" data-cosmetic-kind="profile">
+            <div class="cosmetic-swatch swatch-forest" aria-hidden="true"></div>
+            <h4 class="store-card-title">Forest Nameplate</h4>
+            <p class="store-card-copy">Seasonal badge style for your profile and messages.</p>
+            <span class="store-token-chip">320 Tokens</span>
+            <button class="store-cta" type="button" data-buy-cosmetic="forest-nameplate">Buy cosmetic</button>
+          </article>
+
+          <article class="store-card cosmetic-card" data-cosmetic-id="royal-ink-trail" data-cosmetic-cost="140" data-cosmetic-kind="effects">
+            <div class="cosmetic-swatch swatch-royal" aria-hidden="true"></div>
+            <h4 class="store-card-title">Royal Ink Trail</h4>
+            <p class="store-card-copy">Stylized writing trail animation for your move highlights.</p>
+            <span class="store-token-chip">140 Tokens</span>
+            <button class="store-cta" type="button" data-buy-cosmetic="royal-ink-trail">Buy cosmetic</button>
+          </article>
+
+          <article class="store-card cosmetic-card" data-cosmetic-id="lunar-panel-skin" data-cosmetic-cost="260" data-cosmetic-kind="interface">
+            <div class="cosmetic-swatch swatch-lunar" aria-hidden="true"></div>
+            <h4 class="store-card-title">Lunar Panel Skin</h4>
+            <p class="store-card-copy">Moonlit interface skin for puzzle and social panels.</p>
+            <span class="store-token-chip">260 Tokens</span>
+            <button class="store-cta" type="button" data-buy-cosmetic="lunar-panel-skin">Buy cosmetic</button>
+          </article>
+
+          <article class="store-card cosmetic-card" data-cosmetic-id="pixel-avatar-pack" data-cosmetic-cost="110" data-cosmetic-kind="profile">
+            <div class="cosmetic-swatch swatch-pixel" aria-hidden="true"></div>
+            <h4 class="store-card-title">Pixel Avatar Pack</h4>
+            <p class="store-card-copy">Retro avatar badge set with pixel-art treatment.</p>
+            <span class="store-token-chip">110 Tokens</span>
+            <button class="store-cta" type="button" data-buy-cosmetic="pixel-avatar-pack">Buy cosmetic</button>
+          </article>
+
+          <article class="store-card cosmetic-card" data-cosmetic-id="prism-badge-set" data-cosmetic-cost="200" data-cosmetic-kind="effects">
+            <div class="cosmetic-swatch swatch-prism" aria-hidden="true"></div>
+            <h4 class="store-card-title">Prism Badge Set</h4>
+            <p class="store-card-copy">Holographic rank badges with animated color shift.</p>
+            <span class="store-token-chip">200 Tokens</span>
+            <button class="store-cta" type="button" data-buy-cosmetic="prism-badge-set">Buy cosmetic</button>
+          </article>
+
+          <article class="store-card cosmetic-card" data-cosmetic-id="midnight-chat-bubbles" data-cosmetic-cost="230" data-cosmetic-kind="bubbles">
+            <div class="cosmetic-swatch swatch-midnight" aria-hidden="true"></div>
+            <h4 class="store-card-title">Midnight Chat Bubbles</h4>
+            <p class="store-card-copy">Deep-night bubble pack with subtle glossy accents.</p>
+            <span class="store-token-chip">230 Tokens</span>
+            <button class="store-cta" type="button" data-buy-cosmetic="midnight-chat-bubbles">Buy cosmetic</button>
+          </article>
+
+          <article class="store-card cosmetic-card" data-cosmetic-id="sunset-chat-bubbles" data-cosmetic-cost="210" data-cosmetic-kind="bubbles">
+            <div class="cosmetic-swatch swatch-sunset" aria-hidden="true"></div>
+            <h4 class="store-card-title">Sunset Chat Bubbles</h4>
+            <p class="store-card-copy">Warm gradient bubbles inspired by sunset tones.</p>
+            <span class="store-token-chip">210 Tokens</span>
+            <button class="store-cta" type="button" data-buy-cosmetic="sunset-chat-bubbles">Buy cosmetic</button>
+          </article>
+
+          <article class="store-card cosmetic-card" data-cosmetic-id="glacier-chat-bubbles" data-cosmetic-cost="220" data-cosmetic-kind="bubbles">
+            <div class="cosmetic-swatch swatch-glacier" aria-hidden="true"></div>
+            <h4 class="store-card-title">Glacier Chat Bubbles</h4>
+            <p class="store-card-copy">Cool blue-glass bubbles with crisp icy contrast.</p>
+            <span class="store-token-chip">220 Tokens</span>
+            <button class="store-cta" type="button" data-buy-cosmetic="glacier-chat-bubbles">Buy cosmetic</button>
+          </article>
+
+          <article class="store-card cosmetic-card" data-cosmetic-id="grape-chat-bubbles" data-cosmetic-cost="215" data-cosmetic-kind="bubbles">
+            <div class="cosmetic-swatch swatch-grape" aria-hidden="true"></div>
+            <h4 class="store-card-title">Grape Chat Bubbles</h4>
+            <p class="store-card-copy">Violet-magenta bubble palette with neon highlights.</p>
+            <span class="store-token-chip">215 Tokens</span>
+            <button class="store-cta" type="button" data-buy-cosmetic="grape-chat-bubbles">Buy cosmetic</button>
+          </article>
+
+          <article class="store-card cosmetic-card" data-cosmetic-id="matrix-chat-bubbles" data-cosmetic-cost="260" data-cosmetic-kind="bubbles">
+            <div class="cosmetic-swatch swatch-matrix" aria-hidden="true"></div>
+            <h4 class="store-card-title">Matrix Chat Bubbles</h4>
+            <p class="store-card-copy">High-contrast cyber green bubbles for a hacker vibe.</p>
+            <span class="store-token-chip">260 Tokens</span>
+            <button class="store-cta" type="button" data-buy-cosmetic="matrix-chat-bubbles">Buy cosmetic</button>
+          </article>
+
+          <article class="store-card cosmetic-card" data-cosmetic-id="aurora-board-skin" data-cosmetic-cost="300" data-cosmetic-kind="interface">
+            <div class="cosmetic-swatch swatch-aurora" aria-hidden="true"></div>
+            <h4 class="store-card-title">Aurora Board Skin</h4>
+            <p class="store-card-copy">Animated aurora gradient board skin for puzzle sessions.</p>
+            <span class="store-token-chip">300 Tokens</span>
+            <button class="store-cta" type="button" data-buy-cosmetic="aurora-board-skin">Buy cosmetic</button>
+          </article>
+
+          <article class="store-card cosmetic-card" data-cosmetic-id="golden-victory-flare" data-cosmetic-cost="360" data-cosmetic-kind="effects">
+            <div class="cosmetic-swatch swatch-gold" aria-hidden="true"></div>
+            <h4 class="store-card-title">Golden Victory Flare</h4>
+            <p class="store-card-copy">Win animation flare that triggers after puzzle completion.</p>
+            <span class="store-token-chip">360 Tokens</span>
+            <button class="store-cta" type="button" data-buy-cosmetic="golden-victory-flare">Buy cosmetic</button>
+          </article>
+
+          <article class="store-card cosmetic-card" data-cosmetic-id="vaporwave-frame" data-cosmetic-cost="170" data-cosmetic-kind="profile">
+            <div class="cosmetic-swatch swatch-vapor" aria-hidden="true"></div>
+            <h4 class="store-card-title">Vaporwave Frame</h4>
+            <p class="store-card-copy">80s-inspired profile frame with neon sunset tones.</p>
+            <span class="store-token-chip">170 Tokens</span>
+            <button class="store-cta" type="button" data-buy-cosmetic="vaporwave-frame">Buy cosmetic</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="store-section store-panel" data-tab-panel="inventory" aria-label="User inventory" hidden>
+        <h3 class="store-section-title">Your Inventory</h3>
+        <div class="inventory-toolbar">
+          <p id="inventory-overview" class="inventory-overview">Own cosmetics to manage them here.</p>
+          <div id="inventory-filter-tabs" class="store-subtabs inventory-filter-tabs" role="tablist" aria-label="Inventory categories" hidden>
+            <button class="store-subtab is-active" type="button" data-inventory-filter="all" data-filter-label="All" role="tab" aria-selected="true">All</button>
+            <button class="store-subtab" type="button" data-inventory-filter="bubbles" data-filter-label="Bubbles" role="tab" aria-selected="false">Bubbles</button>
+            <button class="store-subtab" type="button" data-inventory-filter="profile" data-filter-label="Profile" role="tab" aria-selected="false">Profile</button>
+            <button class="store-subtab" type="button" data-inventory-filter="interface" data-filter-label="Interface" role="tab" aria-selected="false">Interface</button>
+            <button class="store-subtab" type="button" data-inventory-filter="effects" data-filter-label="Effects" role="tab" aria-selected="false">Effects</button>
+          </div>
+        </div>
+        <div id="inventory-list" class="store-grid" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 WordPuzz. Built for word-game lovers.</p>
+      </div>
+    </footer>
+
+    <script src="js/theme.js"></script>
+    <script src="js/wallet.js"></script>
+    <script src="js/store.js"></script>
+    <script type="module" src="js/firebase.js"></script>
+    <script type="module" src="js/firebase-auth.js"></script>
+  </body>
+</html>

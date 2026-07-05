@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" fill="none">
+  <defs>
+    <linearGradient id="cw-bg" x1="24" y1="20" x2="132" y2="140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6F8FF"/>
+      <stop offset="1" stop-color="#E4E9FF"/>
+    </linearGradient>
+    <linearGradient id="cw-grid" x1="45" y1="40" x2="117" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6F7EFF"/>
+      <stop offset="1" stop-color="#4A59E8"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" rx="22" fill="url(#cw-bg)"/>
+  <rect x="25" y="25" width="110" height="110" rx="24" fill="#fff"/>
+  <rect x="25" y="25" width="110" height="110" rx="24" stroke="#D4DCFF" stroke-width="4"/>
+  <path d="M52.5 38V122" stroke="#BBC8FF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M80 38V122" stroke="#BBC8FF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M107.5 38V122" stroke="#BBC8FF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M38 52.5H122" stroke="#BBC8FF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M38 80H122" stroke="#BBC8FF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M38 107.5H122" stroke="#BBC8FF" stroke-width="4" stroke-linecap="round"/>
+  <rect x="39" y="39" width="27" height="27" rx="8" fill="url(#cw-grid)"/>
+  <rect x="94" y="66" width="27" height="27" rx="8" fill="url(#cw-grid)"/>
+  <rect x="66" y="94" width="27" height="27" rx="8" fill="url(#cw-grid)"/>
+  <path d="M106 27L133 54" stroke="#5B6CFF" stroke-width="8" stroke-linecap="round" opacity="0.2"/>
+  <path d="M116 27H133V44" stroke="#5B6CFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

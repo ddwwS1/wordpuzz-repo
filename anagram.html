@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>WordPuzz - Anagram</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-row">
+        <div class="brand-row">
+          <a class="page-back" href="index.html" aria-label="Back to home"><- WordPuzz</a>
+        </div>
+        <div class="toolbar-right">
+          <a class="token-balance" href="store.html" aria-label="Open token store">
+            <span class="token-balance-label">Tokens</span>
+            <strong class="token-balance-value">0</strong>
+          </a>
+          <button id="theme-toggle" aria-label="Toggle dark mode" class="icon-btn" type="button">
+            <svg id="theme-icon" width="28" height="28" viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+          </button>
+          <a href="profile.html" aria-label="Open profile">
+            <img src="assets/images/pfp.svg" alt="Account" class="pfp">
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="anagram-hero container">
+      <section class="anagram-intro">
+        <h2>Anagram</h2>
+        <p>Unscramble the tiles, submit your guess, and move through a fresh set of words.</p>
+      </section>
+
+      <section class="anagram-layout" aria-label="Anagram game">
+        <article class="anagram-card anagram-board-card">
+          <div class="anagram-board-head">
+            <p class="anagram-status" id="anagram-status" role="status" aria-live="polite">Ready. Pick a tile to start forming the word.</p>
+            <p class="anagram-progress" id="anagram-progress">0/6 solved</p>
+          </div>
+
+          <div class="anagram-clue-shell">
+            <span class="anagram-clue-label">Clue</span>
+            <strong id="anagram-clue" class="anagram-clue">Loading...</strong>
+          </div>
+
+          <div class="anagram-answer-shell" aria-label="Current answer">
+            <div id="anagram-answer" class="anagram-answer"></div>
+          </div>
+
+          <div class="anagram-tile-shell" aria-label="Letter tiles">
+            <div id="anagram-tiles" class="anagram-tiles"></div>
+          </div>
+
+          <div class="anagram-actions" aria-label="Anagram actions">
+            <button id="anagram-submit" class="anagram-btn" type="button">Submit</button>
+            <button id="anagram-shuffle" class="anagram-btn anagram-btn-quiet" type="button">Shuffle</button>
+            <button id="anagram-clear" class="anagram-btn anagram-btn-quiet" type="button">Clear</button>
+            <button id="anagram-skip" class="anagram-btn anagram-btn-quiet" type="button">Skip</button>
+          </div>
+        </article>
+
+        <article class="anagram-card anagram-side-card">
+          <div class="anagram-side-head">
+            <h3>Word List</h3>
+            <p>Words are hidden until you solve them.</p>
+          </div>
+
+          <ol id="anagram-solved" class="anagram-solved"></ol>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 WordPuzz. Built for word-game lovers.</p>
+      </div>
+    </footer>
+
+    <script src="js/theme.js"></script>
+    <script src="js/wallet.js"></script>
+    <script src="js/social.js"></script>
+    <script src="js/anagram.js"></script>
+    <script type="module" src="js/firebase.js"></script>
+    <script type="module" src="js/firebase-auth.js"></script>
+  </body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>WordPuzz - Scramble</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-row">
+        <div class="brand-row">
+          <a class="page-back" href="index.html" aria-label="Back to home"><- WordPuzz</a>
+        </div>
+        <div class="toolbar-right">
+          <a class="token-balance" href="store.html" aria-label="Open token store">
+            <span class="token-balance-label">Tokens</span>
+            <strong class="token-balance-value">0</strong>
+          </a>
+          <button id="theme-toggle" aria-label="Toggle dark mode" class="icon-btn" type="button">
+            <svg id="theme-icon" width="28" height="28" viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+          </button>
+          <a href="profile.html" aria-label="Open profile">
+            <img src="assets/images/pfp.svg" alt="Account" class="pfp">
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="scramble-hero container">
+      <section class="scramble-intro">
+        <h2>Scramble</h2>
+        <p>Race through short rounds, rebuild the word, and keep your streak alive.</p>
+      </section>
+
+      <section class="scramble-layout" aria-label="Scramble game">
+        <article class="scramble-card scramble-board-card">
+          <div class="scramble-board-head">
+            <p class="scramble-status" id="scramble-status" role="status" aria-live="polite">Ready. Choose letters in order to solve the word.</p>
+            <p class="scramble-progress" id="scramble-progress">0/8 solved</p>
+          </div>
+
+          <div class="scramble-clue-shell">
+            <span class="scramble-clue-label">Clue</span>
+            <strong id="scramble-clue" class="scramble-clue">Loading...</strong>
+          </div>
+
+          <div class="scramble-answer-shell" aria-label="Current answer">
+            <div id="scramble-answer" class="scramble-answer"></div>
+          </div>
+
+          <div class="scramble-tile-shell" aria-label="Letter tiles">
+            <div id="scramble-tiles" class="scramble-tiles"></div>
+          </div>
+
+          <div class="scramble-actions" aria-label="Scramble actions">
+            <button id="scramble-submit" class="scramble-btn" type="button">Submit</button>
+            <button id="scramble-shuffle" class="scramble-btn scramble-btn-quiet" type="button">Shuffle</button>
+            <button id="scramble-clear" class="scramble-btn scramble-btn-quiet" type="button">Clear</button>
+            <button id="scramble-skip" class="scramble-btn scramble-btn-quiet" type="button">Skip</button>
+          </div>
+        </article>
+
+        <article class="scramble-card scramble-side-card">
+          <div class="scramble-side-head">
+            <h3>Solved Words</h3>
+            <p>Each correct guess adds to the list.</p>
+          </div>
+
+          <ol id="scramble-solved" class="scramble-solved"></ol>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 WordPuzz. Built for word-game lovers.</p>
+      </div>
+    </footer>
+
+    <script src="js/theme.js"></script>
+    <script src="js/wallet.js"></script>
+    <script src="js/social.js"></script>
+    <script src="js/scramble.js"></script>
+    <script type="module" src="js/firebase.js"></script>
+    <script type="module" src="js/firebase-auth.js"></script>
+  </body>
+</html>

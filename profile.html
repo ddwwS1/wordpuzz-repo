@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>WordPuzz - Profile</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-row">
+        <div class="brand-row">
+          <a class="page-back" href="index.html" aria-label="Back to home"><- WordPuzz</a>
+        </div>
+        <div class="toolbar-right">
+          <a class="token-balance" href="store.html" aria-label="Open token store">
+            <span class="token-balance-label">Tokens</span>
+            <strong class="token-balance-value">0</strong>
+          </a>
+          <button id="theme-toggle" aria-label="Toggle dark mode" class="icon-btn" type="button">
+            <svg id="theme-icon" width="28" height="28" viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+          </button>
+          <a href="profile.html" aria-label="Open profile">
+            <img src="assets/images/pfp.svg" alt="Account" class="pfp">
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="profile-hero container">
+      <section class="profile-intro">
+        <h2>Your Profile</h2>
+        <p>Manage your account, identity, and cosmetics in one place.</p>
+      </section>
+
+      <section class="profile-grid" aria-label="Profile management">
+        <article class="profile-card">
+          <h3 class="store-section-title">Account</h3>
+          <div class="profile-account-row">
+            <div id="profile-avatar" class="profile-avatar" aria-hidden="true">WP</div>
+            <div>
+              <p id="profile-current-name" class="profile-current-name">Player One</p>
+              <p id="profile-current-account" class="profile-current-account">Account: Guest</p>
+            </div>
+          </div>
+          <form id="change-name-form" class="profile-form">
+            <label for="profile-name-input">Change name</label>
+            <div class="profile-form-row">
+              <input id="profile-name-input" type="text" maxlength="28" placeholder="Enter display name" required>
+              <button class="store-cta" type="submit">Save name</button>
+            </div>
+          </form>
+          <form id="switch-account-form" class="profile-form">
+            <label id="profile-account-label" for="profile-account-select">Change account</label>
+            <div class="profile-form-row">
+              <div id="profile-account-picker" class="profile-select-shell">
+                <select id="profile-account-select" class="profile-native-select" tabindex="-1" aria-hidden="true">
+                  <option value="guest">Guest Player</option>
+                  <option value="ava">Ava Moore</option>
+                  <option value="ethan">Ethan Lee</option>
+                  <option value="maya">Maya Patel</option>
+                </select>
+                <button id="profile-account-trigger" class="profile-select-trigger" type="button" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="profile-account-label profile-account-trigger-text">
+                  <span id="profile-account-trigger-text">Guest Player</span>
+                </button>
+                <div id="profile-account-menu" class="profile-select-menu" role="listbox" aria-labelledby="profile-account-label" hidden></div>
+              </div>
+              <button class="store-cta" type="submit">Switch account</button>
+            </div>
+          </form>
+          <p id="profile-status" class="store-status" role="status" aria-live="polite"></p>
+          <div class="profile-actions">
+            <a class="store-cta" href="settings.html">Open settings</a>
+            <button id="logout-btn" class="store-cta profile-logout-btn" type="button">Logout</button>
+          </div>
+        </article>
+
+        <article class="profile-card">
+          <h3 class="store-section-title">Inventory</h3>
+          <p id="profile-inventory-overview" class="profile-inventory-overview">Loading inventory...</p>
+          <div id="profile-inventory-list" class="profile-inventory-list" aria-live="polite"></div>
+          <div class="profile-inventory-controls">
+            <button id="profile-inventory-toggle" class="store-subtab" type="button" hidden>Show all</button>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 WordPuzz. Built for word-game lovers.</p>
+      </div>
+    </footer>
+
+    <script src="js/theme.js"></script>
+    <script src="js/wallet.js"></script>
+    <script src="js/profile.js"></script>
+    <script type="module" src="js/firebase.js"></script>
+    <script type="module" src="js/firebase-auth.js"></script>
+  </body>
+</html>

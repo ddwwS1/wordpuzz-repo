@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>WordPuzz - Word Search</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-row">
+        <div class="brand-row">
+          <a class="page-back" href="index.html" aria-label="Back to home"><- WordPuzz</a>
+        </div>
+        <div class="toolbar-right">
+          <a class="token-balance" href="store.html" aria-label="Open token store">
+            <span class="token-balance-label">Tokens</span>
+            <strong class="token-balance-value">0</strong>
+          </a>
+          <button id="theme-toggle" aria-label="Toggle dark mode" class="icon-btn" type="button">
+            <svg id="theme-icon" width="28" height="28" viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+          </button>
+          <a href="profile.html" aria-label="Open profile">
+            <img src="assets/images/pfp.svg" alt="Account" class="pfp">
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="wordsearch-hero container">
+      <section class="wordsearch-intro">
+        <h2>Word Search</h2>
+        <p>Find every hidden word in the grid. Drag through letters or click start and end cells.</p>
+      </section>
+
+      <section class="wordsearch-layout" aria-label="Word search game">
+        <article class="wordsearch-card wordsearch-board-card">
+          <div class="wordsearch-board-head">
+            <p class="wordsearch-status" id="wordsearch-status" role="status" aria-live="polite">Ready. Select two cells to find a word.</p>
+            <p class="wordsearch-timer" id="wordsearch-timer">00:00</p>
+          </div>
+
+          <div class="wordsearch-grid-wrap">
+            <div id="wordsearch-grid" class="wordsearch-grid" role="grid" aria-label="Word search grid"></div>
+          </div>
+
+          <div class="wordsearch-actions" aria-label="Word search actions">
+            <button id="wordsearch-clear" class="wordsearch-btn" type="button">Clear Trace</button>
+            <button id="wordsearch-reset" class="wordsearch-btn" type="button">Reset</button>
+            <button id="wordsearch-reveal" class="wordsearch-btn wordsearch-btn-quiet" type="button">Reveal All</button>
+          </div>
+        </article>
+
+        <article class="wordsearch-card wordsearch-list-card">
+          <div class="wordsearch-list-head">
+            <h3>Words To Find</h3>
+            <p class="wordsearch-progress" id="wordsearch-progress">0/6 found</p>
+          </div>
+          <ul id="wordsearch-list" class="wordsearch-list"></ul>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 WordPuzz. Built for word-game lovers.</p>
+      </div>
+    </footer>
+
+    <script src="js/theme.js"></script>
+    <script src="js/wallet.js"></script>
+    <script src="js/social.js"></script>
+    <script src="js/word-search.js"></script>
+    <script type="module" src="js/firebase.js"></script>
+    <script type="module" src="js/firebase-auth.js"></script>
+  </body>
+</html>

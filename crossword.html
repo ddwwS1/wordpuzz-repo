@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>WordPuzz - Crossword</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-row">
+        <div class="brand-row">
+          <a class="page-back" href="index.html" aria-label="Back to home"><- WordPuzz</a>
+        </div>
+        <div class="toolbar-right">
+          <a class="token-balance" href="store.html" aria-label="Open token store">
+            <span class="token-balance-label">Tokens</span>
+            <strong class="token-balance-value">0</strong>
+          </a>
+          <button id="theme-toggle" aria-label="Toggle dark mode" class="icon-btn" type="button">
+            <svg id="theme-icon" width="28" height="28" viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+          </button>
+          <a href="profile.html" aria-label="Open profile">
+            <img src="assets/images/pfp.svg" alt="Account" class="pfp">
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="crossword-hero container">
+      <section class="crossword-intro">
+        <h2>Crossword</h2>
+        <p>Fill each clue to complete the mini grid. Click a clue to jump right to it.</p>
+      </section>
+
+      <section class="crossword-layout" aria-label="Crossword game">
+        <article class="crossword-card crossword-board-card">
+          <div class="crossword-board-head">
+            <p class="crossword-status" id="crossword-status" role="status" aria-live="polite">Ready. Start typing to begin.</p>
+            <p class="crossword-timer" id="crossword-timer" aria-live="off">00:00</p>
+          </div>
+
+          <div class="crossword-grid-wrap">
+            <div id="crossword-grid" class="crossword-grid" role="grid" aria-label="Crossword grid"></div>
+          </div>
+
+          <div class="crossword-actions" aria-label="Crossword actions">
+            <button id="crossword-check" class="crossword-btn" type="button">Check</button>
+            <button id="crossword-clear" class="crossword-btn" type="button">Clear</button>
+            <button id="crossword-reveal" class="crossword-btn crossword-btn-quiet" type="button">Reveal Word</button>
+          </div>
+        </article>
+
+        <article class="crossword-card crossword-clues-card">
+          <div class="crossword-clues-head">
+            <h3>Clues</h3>
+            <p id="crossword-direction" class="crossword-direction">Across</p>
+          </div>
+
+          <div class="crossword-clues-grid">
+            <section class="crossword-clue-group" aria-label="Across clues">
+              <h4>Across</h4>
+              <ol id="across-clues" class="crossword-clue-list"></ol>
+            </section>
+            <section class="crossword-clue-group" aria-label="Down clues">
+              <h4>Down</h4>
+              <ol id="down-clues" class="crossword-clue-list"></ol>
+            </section>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 WordPuzz. Built for word-game lovers.</p>
+      </div>
+    </footer>
+
+    <script src="js/theme.js"></script>
+    <script src="js/wallet.js"></script>
+    <script src="js/social.js"></script>
+    <script src="js/crossword.js"></script>
+    <script type="module" src="js/firebase.js"></script>
+    <script type="module" src="js/firebase-auth.js"></script>
+  </body>
+</html>
